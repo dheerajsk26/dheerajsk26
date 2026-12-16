@@ -1,35 +1,32 @@
-<img width="4950" height="1238" alt="LinkedIn Banner" src="https://github.com/user-attachments/assets/a8e66b98-57f4-4539-994f-d2a0e52aed0b" />
+<img width="1584" height="396" alt="DE LinkedIn Banner" src="https://github.com/user-attachments/assets/8f7e709c-26e7-41d5-bf7e-2713ea1331d1" />
+
 
 
 
 ## Hi there 👋, my name is Dheeraj S Kulkarni
-### Data Analytics and Engineering
+### Data Engineer
 ----------------------------------------------------------------------------------------------------------------------------------
 #### About: 
 
-Data Analyst with ~4 years of total work experience in agile environments in the banking domain, holding an MS in Business Analytics from the University of Limerick, Ireland. Adept at translating complex data into actionable insights for key stakeholders. Skilled in data analysis, BI tools, and cloud platforms, with a strong foundation in data engineering and data warehousing. 8x certified across AWS, Azure, Snowflake, Databricks, Excel, and Power BI, demonstrating expertise in multi-cloud data platforms and a strong analytical mindset.
+Databricks Certified Big Data Engineer with ~4 years of experience in agile environments, primarily in the banking domain, holding an MS in Business Analytics from the University of Limerick, Ireland. Skilled in building and working with scalable data processing solutions using Apache Spark, PySpark, Spark SQL, and Azure Databricks, with a strong foundation in data engineering, data warehousing, and SQL. Proficient in leveraging cloud technologies and modern data platforms to transform, process, and manage large datasets efficiently. Certified in Azure, AWS, Databricks, Snowflake, Power BI and Excel, combining strong analytical capabilities with a data engineering mindset.
 
-I possess a deep-seated drive to take charge and constantly develop my leadership abilities. Whether it's organising a trip with friends, hosting a party, being captain of the school badminton team, serving as a class representative, or leading a team at work, my natural inclination towards leadership enables me to confidently take charge and effectively manage people.
 
-When I'm not immersing myself in data analysis, you can often find me either clicking pictures, writing micro tales, poems or reading. I also invest time in enhancing my knowledge of personal finance and the stock market, and I love exploring new places. 
+I possess a deep-seated drive for taking charge and constantly developing my leadership abilities. Whether it's organising a trip with friends, hosting a party, being captain of the school badminton team, serving as a class representative, or leading a team at work, my natural inclination towards leadership enables me to confidently take charge and effectively manage people.
 
-Please feel free to contact me here on LinkedIn to discuss potential opportunities, photography or the stock market; we can get it done together!
+When I'm not immersing myself in data  — you can often find me either clicking pictures, writing microtales, poems or reading. I also invest time in enhancing my knowledge of personal finance and the stock market, and I love exploring new places. 
+
+Please feel free to contact me here on LinkedIn to discuss potential opportunities; let's discuss!
 
 ______________________________________________
-
 𝗣𝗿𝗼𝗳𝗲𝘀𝘀𝗶𝗼𝗻𝗮𝗹 𝗦𝗸𝗶𝗹𝗹𝘀 
 
-Tools: Excel, Power Query, Power BI, Tableau, Google Docs, Google Sheets, GitHub, Jupyter Notebooks, Jira, Confluence, Linux, MS Word, MS PowerPoint, Notion, Prompt Engineering
+Tools: Excel, Power Query, Power BI, Google Docs, Google Sheets, GitHub, Jupyter Notebooks, Jira, Confluence, Linux, MS Word, MS PowerPoint, Notion, Claude APIs, LLMs, RAG  
+Cloud Services & Data Engineering: Hadoop, Apache Spark, Azure Databricks (Delta Lake, Unity Catalog, Lakeflow Jobs & Pipelines), Azure (Azure VMs, ADF, ADLS Gen2), AWS (IAM, EC2, S3, RDS, Glue, Athena), MySQL, Snowflake  
+Programming & Scripting: SQL, Python (NumPy, Pandas, DataFrames), PySpark, Spark SQL, DAX  
+Data & Analytics: Statistics, Data Modelling and Warehousing, EDA, Data Visualisation, Medallion Architecture  
+SDLC methodologies: Waterfall, Agile (Scrum and Kanban)  
+Soft Skills: Leadership, Problem-Solving, Critical Thinking, Root-Cause Analysis, Communication Skills, Collaboration  
 
-Cloud Services, Databases and Data Warehouses: AWS (IAM, EC2, S3, RDS, Glue, Athena), Azure(Azure Data Factory, ADLS), MySQL, Snowflake, Apache Spark, Databricks
-
-SDLC methodologies: Waterfall, Agile (Scrum and Kanban)
-
-Programming & Scripting: SQL, DAX, Python (Numpy, Pandas, Matplotlib, Seaborn), PySpark and Big Data basics
-
-Data & Analytics: Statistics, Machine Learning, Data Modelling, Exploratory Data Analysis, Data Visualisation, Predictive & Descriptive Analysis, ETL, A/B Testing, Data Storytelling
-
-Soft Skills: Leadership, Problem-Solving, Critical Thinking, Root-Cause Analysis, Communication Skills, Collaboration 
 __________________________________________________________________________________________________
 𝗡𝗼𝘁𝗮𝗯𝗹𝗲 𝗔𝗰𝗰𝗼𝗺𝗽𝗹𝗶𝘀𝗵𝗺𝗲𝗻𝘁𝘀
 
@@ -42,7 +39,7 @@ communication skills as the CR for the Business Analytics class during the acade
 '24. 
 __________________________________________________________________________________________________
 
-- **Currently looking for a full-time Data Analyst/Business Analyst role in Bengaluru, India**
+- **Currently looking for a full-time Data Engineer role in India**
 - Mail: dheerajsk26@gmail.com
 - [Project Portfolio](https://dheerajsk.carrd.co/)
 
