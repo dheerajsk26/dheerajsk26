@@ -15,7 +15,7 @@ I possess a deep-seated drive for taking charge and constantly developing my lea
 
 When I'm not immersing myself in data  — you can often find me either clicking pictures, writing microtales, poems or reading. I also invest time in enhancing my knowledge of personal finance and the stock market, and I love exploring new places. 
 
-Please feel free to contact me here on LinkedIn to discuss potential opportunities; let's discuss!
+Please feel free to contact me on LinkedIn to discuss potential opportunities; let's discuss!
 
 ______________________________________________
 𝗣𝗿𝗼𝗳𝗲𝘀𝘀𝗶𝗼𝗻𝗮𝗹 𝗦𝗸𝗶𝗹𝗹𝘀 
